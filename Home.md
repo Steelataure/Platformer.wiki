@@ -18,4 +18,7 @@ Le jeu est un platformer avec la présence de plusieurs niveaux et de boss
 * Mise en place de menu options
 * Statistiques en fin de jeu
 
+## --------------- Auteur ----------------
+Alexandre Buisset (Steel)
+
 
